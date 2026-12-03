@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../manifest-integrated"
+		},
+		{
+			"path": "../manifest-template"
+		},
+		{
+			"path": "../manifest-template-workbench"
+		},
+		{
+			"path": "."
+		}
+	]
+}
