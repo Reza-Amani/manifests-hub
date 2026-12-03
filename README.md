@@ -5,7 +5,10 @@ Open this hub alongside manifest templates and, optionally, a target project. Th
 ## Repositories and shorthand
 
 - **hub** or **workspace** means this folder, `manifests-hub`.
-- A **manifest repo** is a reusable template. The known templates are **coding** (`manifest-template`), **workbench** (`manifest-template-workbench`), and **integrated** (`manifest-integrated`).
+- A **manifest repo** is a reusable template. The known templates are **coding**, **workbench**, and **integrated**:
+  - **coding** (`manifest-template`): https://github.com/Reza-Amani/manifest-template
+  - **workbench** (`manifest-template-workbench`): https://github.com/Reza-Amani/manifest-template-workbench
+  - **integrated** (`manifest-integrated`): https://github.com/Reza-Amani/manifest-integrated
 - The **target** is the project you want to change. It can be a new project or one that already uses a manifest.
 
 ## Work on a target project
