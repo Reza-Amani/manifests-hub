@@ -23,7 +23,7 @@ For these tasks, templates are read-only unless you explicitly ask to edit one. 
 
 ## Develop the integrated template
 
-Open [manifests-hub.code-workspace](manifests-hub.code-workspace) for the original four-folder setup: the hub and all three templates, with no target project. In this workflow, draw ideas from `coding` and `workbench` and write them to `integrated`. The goal is a single `.manifest/` for solo projects that keeps coding light and supports workbench flows. Backports to a source template are explicit requests, not part of synthesis.
+Open [manifests-hub.code-workspace](manifests-hub.code-workspace) for the original four-folder setup: the hub and all three templates, with no target project. In this workflow, draw ideas from `coding` and `workbench` and write them to `integrated`. The goal is a single `.agents/` for solo projects that keeps coding light and supports workbench flows. Backports to a source template are explicit requests, not part of synthesis.
 
 ## License
 
